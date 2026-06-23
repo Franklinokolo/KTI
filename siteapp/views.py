@@ -9,3 +9,6 @@ def AboutView(request):
 
 def ProgramView(request):
     return render(request, 'programs.html')
+
+def ContactView(request):
+    return render(request, 'contact.html')
